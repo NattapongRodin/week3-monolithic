@@ -6,7 +6,8 @@
 
 ## 📋 Overview
 
-This is a **starter code template** for building a Task Board application with Monolithic Architecture. You will implement the missing parts following the TODO comments in the code.
+<img width="1182" height="900" alt="image" src="https://github.com/user-attachments/assets/786abc57-b45b-4872-b484-013400b88a4d" />
+
 
 ---
 
